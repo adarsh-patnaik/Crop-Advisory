@@ -1,0 +1,13 @@
+# Compiled Java output
+out/
+*.class
+
+# Generated reports
+reports/*.txt
+!reports/.gitkeep
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

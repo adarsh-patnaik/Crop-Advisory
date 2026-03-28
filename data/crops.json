@@ -1,0 +1,172 @@
+[
+  {
+    "name": "Rice",
+    "soilTypes": ["Clayey", "Alluvial"],
+    "seasons": ["Kharif"],
+    "careTips": [
+      "Use healthy nursery seedlings for transplanting.",
+      "Maintain shallow standing water during early growth.",
+      "Keep the field weed-free during tillering."
+    ],
+    "wateringSchedule": "Keep 2-5 cm water in the field during vegetative growth and drain before harvest.",
+    "fertilizers": [
+      "Apply farmyard manure before land preparation.",
+      "Use NPK 120:60:40 kg per hectare in split doses."
+    ],
+    "pests": ["Stem borer", "Brown planthopper"],
+    "diseases": ["Blast", "Bacterial leaf blight"]
+  },
+  {
+    "name": "Wheat",
+    "soilTypes": ["Loamy", "Clay Loam"],
+    "seasons": ["Rabi"],
+    "careTips": [
+      "Use certified seed and timely sowing for better yield.",
+      "Maintain proper spacing to support tillering.",
+      "Monitor weeds during the first 45 days."
+    ],
+    "wateringSchedule": "Irrigate at crown root initiation, tillering, flowering, and grain filling stages.",
+    "fertilizers": [
+      "Apply 10-12 tons farmyard manure per hectare before sowing.",
+      "Use NPK 120:60:40 kg per hectare with nitrogen in split doses."
+    ],
+    "pests": ["Aphids", "Termites"],
+    "diseases": ["Rust", "Loose smut"]
+  },
+  {
+    "name": "Maize",
+    "soilTypes": ["Well-drained Loam", "Sandy Loam"],
+    "seasons": ["Kharif", "Rabi"],
+    "careTips": [
+      "Ensure good drainage to avoid root stress.",
+      "Thin plants after establishment for proper spacing.",
+      "Earth up around the base during rapid growth."
+    ],
+    "wateringSchedule": "Irrigate at knee-high, tasseling, silking, and grain filling stages.",
+    "fertilizers": [
+      "Apply compost before sowing.",
+      "Use NPK 120:60:40 kg per hectare with nitrogen split across growth stages."
+    ],
+    "pests": ["Fall armyworm", "Stem borer"],
+    "diseases": ["Turcicum leaf blight", "Downy mildew"]
+  },
+  {
+    "name": "Cotton",
+    "soilTypes": ["Black Soil", "Alluvial"],
+    "seasons": ["Kharif"],
+    "careTips": [
+      "Choose a sunny field with good drainage.",
+      "Control weeds early to reduce competition.",
+      "Avoid excessive vegetative growth from overwatering."
+    ],
+    "wateringSchedule": "Provide irrigation every 10-15 days depending on rainfall and flowering stage.",
+    "fertilizers": [
+      "Apply farmyard manure during field preparation.",
+      "Use NPK 100:50:50 kg per hectare in basal and top dressings."
+    ],
+    "pests": ["Bollworm", "Whitefly"],
+    "diseases": ["Wilt", "Leaf curl virus"]
+  },
+  {
+    "name": "Soybean",
+    "soilTypes": ["Loamy", "Clay Loam"],
+    "seasons": ["Kharif"],
+    "careTips": [
+      "Treat seeds with rhizobium culture before sowing.",
+      "Maintain field drainage during heavy rains.",
+      "Inspect pods regularly during the reproductive phase."
+    ],
+    "wateringSchedule": "Usually rainfed, but irrigate during flowering and pod filling if moisture is low.",
+    "fertilizers": [
+      "Apply 5 tons organic manure per hectare.",
+      "Use NPK 20:60:40 kg per hectare at sowing."
+    ],
+    "pests": ["Girdle beetle", "Semilooper"],
+    "diseases": ["Yellow mosaic virus", "Rust"]
+  },
+  {
+    "name": "Mustard",
+    "soilTypes": ["Loamy", "Sandy Loam"],
+    "seasons": ["Rabi"],
+    "careTips": [
+      "Sow on time for strong winter establishment.",
+      "Maintain proper spacing for airflow.",
+      "Monitor flowering closely for sucking pests."
+    ],
+    "wateringSchedule": "Provide 2-3 irrigations at branching, flowering, and siliqua formation stages.",
+    "fertilizers": [
+      "Apply compost before sowing.",
+      "Use NPK 80:40:40 kg per hectare with sulfur where needed."
+    ],
+    "pests": ["Aphids", "Painted bug"],
+    "diseases": ["Alternaria blight", "White rust"]
+  },
+  {
+    "name": "Tomato",
+    "soilTypes": ["Sandy Loam", "Loamy"],
+    "seasons": ["Kharif", "Rabi", "Summer"],
+    "careTips": [
+      "Use healthy seedlings and stake plants when needed.",
+      "Mulch around plants to preserve moisture.",
+      "Remove infected leaves early to limit spread."
+    ],
+    "wateringSchedule": "Irrigate every 5-7 days, increasing frequency during fruit set in hot weather.",
+    "fertilizers": [
+      "Apply well-decomposed manure before transplanting.",
+      "Use NPK 100:50:50 kg per hectare with additional potassium during fruiting."
+    ],
+    "pests": ["Fruit borer", "Whitefly"],
+    "diseases": ["Early blight", "Leaf curl virus"]
+  },
+  {
+    "name": "Groundnut",
+    "soilTypes": ["Sandy Loam", "Well-drained Loam"],
+    "seasons": ["Kharif", "Rabi"],
+    "careTips": [
+      "Prepare a loose seedbed for proper pegging.",
+      "Avoid waterlogging throughout the season.",
+      "Keep fields clean during the early vegetative stage."
+    ],
+    "wateringSchedule": "Irrigate at flowering, pegging, and pod development when rainfall is insufficient.",
+    "fertilizers": [
+      "Apply gypsum at flowering for pod filling support.",
+      "Use NPK 20:40:40 kg per hectare along with organic manure."
+    ],
+    "pests": ["Leaf miner", "Aphids"],
+    "diseases": ["Tikka leaf spot", "Rust"]
+  },
+  {
+    "name": "Sugarcane",
+    "soilTypes": ["Loamy", "Alluvial"],
+    "seasons": ["Spring", "Autumn"],
+    "careTips": [
+      "Use healthy setts from disease-free canes.",
+      "Ensure regular earthing up and trash mulching.",
+      "Maintain clean irrigation channels."
+    ],
+    "wateringSchedule": "Irrigate every 7-10 days in summer and every 15-20 days in cooler months.",
+    "fertilizers": [
+      "Apply press mud or compost during field preparation.",
+      "Use NPK 250:115:115 kg per hectare in multiple split doses."
+    ],
+    "pests": ["Early shoot borer", "Pyrilla"],
+    "diseases": ["Red rot", "Smut"]
+  },
+  {
+    "name": "Chickpea",
+    "soilTypes": ["Sandy Loam", "Loamy"],
+    "seasons": ["Rabi"],
+    "careTips": [
+      "Use disease-free seed and proper seed treatment.",
+      "Avoid over-irrigation during vegetative growth.",
+      "Monitor pod formation for insect damage."
+    ],
+    "wateringSchedule": "Usually requires 1-2 irrigations at branching and pod formation if soil moisture is low.",
+    "fertilizers": [
+      "Apply 5 tons compost per hectare before sowing.",
+      "Use NPK 20:50:20 kg per hectare with rhizobium inoculation."
+    ],
+    "pests": ["Pod borer", "Cutworm"],
+    "diseases": ["Fusarium wilt", "Ascochyta blight"]
+  }
+]
